@@ -1,0 +1,9 @@
+{
+  "network": "Stable Studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "explorer": "https://explorer-studio.genlayer.com",
+  "sdk": "genlayer-js@2.0.0-rc.3",
+  "contractSource": "contracts/fairshare.py",
+  "protocol": "fairshare-1"
+}

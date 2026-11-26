@@ -1,0 +1,31 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  contract-and-sdk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install
+        run: |
+          python3 -m pip install -r requirements-validation.txt
+          npm install genlayer-js@2.0.0-rc.3 tsx typescript
+      - name: Contract tests
+        run: python3 -m unittest discover -s tests -v
+      - name: SDK tests
+        run: npx tsx --test tests/sdk.test.ts
+      - name: Schema checks
+        run: npx tsx scripts/schema.ts
+      - name: Manifest must stay unconfigured until deployed
+        run: |
+          node -e "const m=require('./deployment.json');if(m.status!=='NOT_DEPLOYED'&& !m.address)process.exit(1);console.log(m.status)"

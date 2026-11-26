@@ -1,0 +1,25 @@
+{
+  "_readme": [
+    "Quotation template for a live run. Replace every placeholder before sealing.",
+    "The contract rejects a specification that still contains a placeholder, so this file cannot be submitted as-is.",
+    "Fields: title 3-120 characters, currency one of GBP, USD or EUR, quotation 20-6000 characters,",
+    "source_locator 0-300 characters, and between 2 and 4 members with distinct names and distinct nonzero wallets.",
+    "Remove this _readme key before use; the contract schema accepts exactly five top-level keys."
+  ],
+  "title": "REPLACE WITH THE SHARED ORDER TITLE",
+  "currency": "GBP",
+  "quotation": "REPLACE WITH THE FULL SUPPLIER QUOTATION. State, for every combination of participants you serve, the total standalone cost of serving exactly that combination, expressed in the same currency. Include every figure the supplier actually quoted; do not invent a price that the supplier did not give.",
+  "source_locator": "REPLACE WITH WHERE THE QUOTATION IS HELD, FOR EXAMPLE A SUPPLIER PORTAL REFERENCE OR AN ORDER NUMBER",
+  "members": [
+    {
+      "name": "REPLACE FIRST PARTICIPANT NAME",
+      "address": "0x0000000000000000000000000000000000000000",
+      "description": "REPLACE WITH WHAT THIS PARTICIPANT CONTRIBUTES TO THE SHARED ORDER."
+    },
+    {
+      "name": "REPLACE SECOND PARTICIPANT NAME",
+      "address": "0x0000000000000000000000000000000000000000",
+      "description": "REPLACE WITH WHAT THIS PARTICIPANT CONTRIBUTES TO THE SHARED ORDER."
+    }
+  ]
+}

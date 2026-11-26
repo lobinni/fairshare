@@ -1,0 +1,21 @@
+name: browser
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  workspace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install
+        run: npm install
+      - name: Build the workspace
+        run: npm run build
+      - name: Read-only browser check
+        run: npx tsx scripts/verify-browser.ts

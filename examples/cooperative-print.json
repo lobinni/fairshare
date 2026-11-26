@@ -1,0 +1,26 @@
+{
+  "tag": "spring-exhibition",
+  "specification": {
+    "title": "Spring exhibition shared print run",
+    "currency": "GBP",
+    "quotation": "Shared exhibition print run priced in GBP. Serving the organiser alone: 140.00. Serving the studio alone: 190.00. Serving the venue alone: 110.00. Serving the organiser and the studio together: 330.00. Serving the organiser and the venue together: 250.00. Serving the studio and the venue together: 300.00. Serving all three together: 420.00. Every figure covers proofing, print and delivery for exactly the participants named. No tax, rush charge or optional extra is quoted, and no discount applies beyond the figures above.",
+    "source_locator": "Supplier quotation held by the organiser; reference recorded with the order",
+    "members": [
+      {
+        "name": "Organiser",
+        "address": "0x1f2e3d4c5b6a79887766554433221100ffeeddcc",
+        "description": "Places the shared order and holds the supplier quotation."
+      },
+      {
+        "name": "Studio",
+        "address": "0x2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d",
+        "description": "Prepares artwork, proofs and colour approval for the run."
+      },
+      {
+        "name": "Venue",
+        "address": "0x3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f",
+        "description": "Hosts the exhibition, takes delivery and displays the output."
+      }
+    ]
+  }
+}

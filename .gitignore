@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.local/
+artifacts/
+.env
+.env.local
+__pycache__/
+*.pyc
+.pytest_cache/
+evidence/live.json.tmp

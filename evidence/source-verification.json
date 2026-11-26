@@ -1,0 +1,13 @@
+{
+  "network": "Stable Studionet",
+  "chainId": 61999,
+  "contract": "0x6587663A7F5e2fBe74e0AFF34E8B1Cfb33CF8711",
+  "sourceSha256": "ffcc1ed3bf61e60118901ccd7a29d95c51d3dc8751715dc2d1211b284f676184",
+  "matchesManifest": true,
+  "localMatchesDeployed": true,
+  "lineEndings": "CRLF",
+  "protocol": "fairshare-1",
+  "maxMembers": 4,
+  "currencyDecimals": 2,
+  "rulesLength": 1223
+}

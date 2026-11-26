@@ -1,0 +1,69 @@
+# FairShare frontend test suite
+# npx tsx --test tests/frontend.test.ts
+# 2026-11-26T16:30:38Z
+
+TAP version 13
+# Subtest: an empty draft does not finalise
+ok 1 - an empty draft does not finalise
+  ---
+  duration_ms: 1.470542
+  ...
+# Subtest: a complete draft finalises and normalises addresses
+ok 2 - a complete draft finalises and normalises addresses
+  ---
+  duration_ms: 0.424446
+  ...
+# Subtest: a draft with a duplicate wallet is rejected with the contract code
+ok 3 - a draft with a duplicate wallet is rejected with the contract code
+  ---
+  duration_ms: 0.460836
+  ...
+# Subtest: a draft with a bad tag is rejected with TAG
+ok 4 - a draft with a bad tag is rejected with TAG
+  ---
+  duration_ms: 0.268481
+  ...
+# Subtest: the connected signer becomes the first roster member
+ok 5 - the connected signer becomes the first roster member
+  ---
+  duration_ms: 0.144926
+  ...
+# Subtest: intentBook produces an owner-qualified identifier for a seal
+ok 6 - intentBook produces an owner-qualified identifier for a seal
+  ---
+  duration_ms: 0.117813
+  ...
+# Subtest: an unresolved operation blocks a second submission for the same book
+ok 7 - an unresolved operation blocks a second submission for the same book
+  ---
+  duration_ms: 0.473475
+  ...
+# Subtest: an invitation accepts the qualified form and a pasted link
+ok 8 - an invitation accepts the qualified form and a pasted link
+  ---
+  duration_ms: 1.015316
+  ...
+# Subtest: the release record is deployed and the address resolves
+ok 9 - the release record is deployed and the address resolves
+  ---
+  duration_ms: 0.292723
+  ...
+# Subtest: addresses are shortened for display only
+ok 10 - addresses are shortened for display only
+  ---
+  duration_ms: 0.166331
+  ...
+# Subtest: every nonempty coalition is enumerable for the largest roster
+ok 11 - every nonempty coalition is enumerable for the largest roster
+  ---
+  duration_ms: 0.168676
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 740.815014

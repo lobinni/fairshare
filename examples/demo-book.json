@@ -1,0 +1,107 @@
+{
+  "note": "Prepared book shown on the overview. The roster and quotation come from the sample in examples/cooperative-print.json with the project's three default wallets. Nothing here is chain state: the preview is derived locally from the quotation, and every action on this book is a live transaction. Regenerate the preview with python3 scripts/build_demo.py.",
+  "owner": "0xc782a9C1Ee1cFdc7D26AAa3c0649Cd6827fd6246",
+  "tag": "spring-exhibition",
+  "specification": {
+    "title": "Spring exhibition shared print run",
+    "currency": "GBP",
+    "quotation": "Shared exhibition print run priced in GBP. Serving the organiser alone: 140.00. Serving the studio alone: 190.00. Serving the venue alone: 110.00. Serving the organiser and the studio together: 330.00. Serving the organiser and the venue together: 250.00. Serving the studio and the venue together: 300.00. Serving all three together: 420.00. Every figure covers proofing, print and delivery for exactly the participants named. No tax, rush charge or optional extra is quoted, and no discount applies beyond the figures above.",
+    "source_locator": "Supplier quotation held by the organiser; reference recorded with the order",
+    "members": [
+      {
+        "name": "Organiser",
+        "address": "0xc782a9C1Ee1cFdc7D26AAa3c0649Cd6827fd6246",
+        "description": "Places the shared order and holds the supplier quotation."
+      },
+      {
+        "name": "Studio",
+        "address": "0x0794F5b0Bd86B5631DC839d06E8121d6256e3abE",
+        "description": "Prepares artwork, proofs and colour approval for the run."
+      },
+      {
+        "name": "Venue",
+        "address": "0x62830DB71D59e23Adfc470FD196Ce7252B57652f",
+        "description": "Hosts the exhibition, takes delivery and displays the output."
+      }
+    ]
+  },
+  "preview": {
+    "provenance": "DERIVED_FROM_SAMPLE_QUOTATION",
+    "note": "Computed by contracts/fairshare.py from the quotation above. Not chain state.",
+    "status": "READY",
+    "method": "SHAPLEY",
+    "denominator": 6,
+    "numerators": [
+      80000,
+      110000,
+      62000
+    ],
+    "charges": [
+      13334,
+      18333,
+      10333
+    ],
+    "costs": [
+      0,
+      14000,
+      19000,
+      33000,
+      11000,
+      25000,
+      30000,
+      42000
+    ],
+    "blockers": [],
+    "rounding_order": [
+      0,
+      1,
+      2
+    ]
+  },
+  "accepted": {
+    "rows": [
+      {
+        "mask": 1,
+        "status": "KNOWN",
+        "cost": 14000,
+        "quote": "Serving the organiser alone: 140.00."
+      },
+      {
+        "mask": 2,
+        "status": "KNOWN",
+        "cost": 19000,
+        "quote": "Serving the studio alone: 190.00."
+      },
+      {
+        "mask": 3,
+        "status": "KNOWN",
+        "cost": 33000,
+        "quote": "Serving the organiser and the studio together: 330.00."
+      },
+      {
+        "mask": 4,
+        "status": "KNOWN",
+        "cost": 11000,
+        "quote": "Serving the venue alone: 110.00."
+      },
+      {
+        "mask": 5,
+        "status": "KNOWN",
+        "cost": 25000,
+        "quote": "Serving the organiser and the venue together: 250.00."
+      },
+      {
+        "mask": 6,
+        "status": "KNOWN",
+        "cost": 30000,
+        "quote": "Serving the studio and the venue together: 300.00."
+      },
+      {
+        "mask": 7,
+        "status": "KNOWN",
+        "cost": 42000,
+        "quote": "Serving all three together: 420.00."
+      }
+    ]
+  }
+}

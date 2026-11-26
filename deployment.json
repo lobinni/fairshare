@@ -1,0 +1,16 @@
+{
+  "protocol": "fairshare-1",
+  "status": "DEPLOYED",
+  "network": "Stable Studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sdk": "genlayer-js@2.0.0-rc.3",
+  "contract": "contracts/fairshare.py",
+  "address": "0x6587663A7F5e2fBe74e0AFF34E8B1Cfb33CF8711",
+  "explorer": "https://explorer-studio.genlayer.com/address/0x6587663A7F5e2fBe74e0AFF34E8B1Cfb33CF8711",
+  "sourceSha256": "ffcc1ed3bf61e60118901ccd7a29d95c51d3dc8751715dc2d1211b284f676184",
+  "lineEndings": "CRLF",
+  "deployTransaction": null,
+  "updatedAt": "2026-11-26T14:05:00Z",
+  "notes": "This file is the single source of truth for the deployed contract address. sourceSha256 is the SHA-256 of the deployed artifact exactly as the chain returns it; the deployment pipeline emits CRLF, so the local release source in contracts/fairshare.py is compared after normalising line endings and is otherwise byte identical. scripts/verify.ts and scripts/milestone.ts enforce both halves of that rule, and scripts/record.ts refreshes the record from the chain. deployTransaction is left null because the deployment was broadcast outside this repository. Every script, SDK call and browser view resolves the address from here, or from the FAIRSHARE_CONTRACT_ADDRESS environment variable when that override is set."
+}

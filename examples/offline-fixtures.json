@@ -1,0 +1,278 @@
+{
+  "note": "Offline fixtures for the workspace inspector. They are stored examples, never a substitute for live state. The Live view always reads the configured deployment.",
+  "fixtures": [
+    {
+      "id": "example:ready-print-run",
+      "label": "Ready allocation",
+      "owner": "0x1f2e3d4c5b6a79887766554433221100ffeeddcc",
+      "state": "READY",
+      "revision": 1,
+      "approvals": [],
+      "input": {
+        "title": "Spring exhibition shared print run",
+        "currency": "GBP",
+        "quotation": "Shared exhibition print run priced in GBP. Serving the organiser alone: 140.00. Serving the studio alone: 190.00. Serving the venue alone: 110.00. Serving the organiser and the studio together: 330.00. Serving the organiser and the venue together: 250.00. Serving the studio and the venue together: 300.00. Serving all three together: 420.00. Every figure covers proofing, print and delivery for exactly the participants named. No tax, rush charge or optional extra is quoted, and no discount applies beyond the figures above.",
+        "source_locator": "Supplier quotation held by the organiser; reference recorded with the order",
+        "members": [
+          {
+            "name": "Organiser",
+            "address": "0x1f2e3d4c5b6a79887766554433221100ffeeddcc",
+            "description": "Places the shared order and holds the supplier quotation."
+          },
+          {
+            "name": "Studio",
+            "address": "0x2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d",
+            "description": "Prepares artwork, proofs and colour approval for the run."
+          },
+          {
+            "name": "Venue",
+            "address": "0x3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f",
+            "description": "Hosts the exhibition, takes delivery and displays the output."
+          }
+        ]
+      },
+      "input_hash": "fixture",
+      "accepted": {
+        "rows": [
+          {
+            "mask": 1,
+            "status": "KNOWN",
+            "cost": 14000,
+            "quote": "Serving the organiser alone: 140.00."
+          },
+          {
+            "mask": 2,
+            "status": "KNOWN",
+            "cost": 19000,
+            "quote": "Serving the studio alone: 190.00."
+          },
+          {
+            "mask": 3,
+            "status": "KNOWN",
+            "cost": 33000,
+            "quote": "Serving the organiser and the studio together: 330.00."
+          },
+          {
+            "mask": 4,
+            "status": "KNOWN",
+            "cost": 11000,
+            "quote": "Serving the venue alone: 110.00."
+          },
+          {
+            "mask": 5,
+            "status": "KNOWN",
+            "cost": 25000,
+            "quote": "Serving the organiser and the venue together: 250.00."
+          },
+          {
+            "mask": 6,
+            "status": "KNOWN",
+            "cost": 30000,
+            "quote": "Serving the studio and the venue together: 300.00."
+          },
+          {
+            "mask": 7,
+            "status": "KNOWN",
+            "cost": 42000,
+            "quote": "Serving all three together: 420.00."
+          }
+        ]
+      },
+      "proof": {
+        "status": "READY",
+        "costs": [
+          0,
+          14000,
+          19000,
+          33000,
+          11000,
+          25000,
+          30000,
+          42000
+        ],
+        "method": "SHAPLEY",
+        "baseline_charges": [
+          13334,
+          18333,
+          10333
+        ],
+        "selected_charges": [
+          13334,
+          18333,
+          10333
+        ],
+        "denominator": 6,
+        "numerators": [
+          80000,
+          110000,
+          62000
+        ],
+        "charges": [
+          13334,
+          18333,
+          10333
+        ],
+        "rounding_order": [
+          0,
+          1,
+          2
+        ],
+        "blockers": []
+      },
+      "allocation_hash": "51425c94fe3afdef615ea9bec48a3791c223c78c1698ec164c18c1785be999a9"
+    },
+    {
+      "id": "example:blocked-surcharge",
+      "label": "Blocked surcharge",
+      "owner": "0x2a3b4c5d6e7f8091a2b3c4d5e6f708192a3b4c5d",
+      "state": "BLOCKED",
+      "revision": 1,
+      "approvals": [],
+      "input": {
+        "title": "Two-site delivery with a second machine pass",
+        "currency": "GBP",
+        "quotation": "Serving the depot alone costs 60.00. Serving the workshop alone costs 60.00. Serving both sites in a single run costs 200.00 because the press needs a second machine pass. No other combination is quoted. The figures cover transport and press time only.",
+        "source_locator": "Transport schedule held by the depot",
+        "members": [
+          {
+            "name": "Depot",
+            "address": "0x4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f7",
+            "description": "Collects the finished goods and stores them."
+          },
+          {
+            "name": "Workshop",
+            "address": "0x5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f708",
+            "description": "Runs the press and finishes each sheet."
+          }
+        ]
+      },
+      "input_hash": "fixture",
+      "accepted": {
+        "rows": [
+          {
+            "mask": 1,
+            "status": "KNOWN",
+            "cost": 6000,
+            "quote": "Serving the depot alone costs 60.00."
+          },
+          {
+            "mask": 2,
+            "status": "KNOWN",
+            "cost": 6000,
+            "quote": "Serving the workshop alone costs 60.00."
+          },
+          {
+            "mask": 3,
+            "status": "KNOWN",
+            "cost": 20000,
+            "quote": "Serving both sites in a single run costs 200.00"
+          }
+        ]
+      },
+      "proof": {
+        "status": "BLOCKED",
+        "costs": [
+          0,
+          6000,
+          6000,
+          20000
+        ],
+        "method": "NO_STABLE_INTEGER",
+        "baseline_charges": [
+          10000,
+          10000
+        ],
+        "selected_charges": null,
+        "denominator": 2,
+        "numerators": [
+          20000,
+          20000
+        ],
+        "charges": [
+          10000,
+          10000
+        ],
+        "rounding_order": [
+          0,
+          1
+        ],
+        "blockers": [
+          {
+            "mask": 1,
+            "standalone_cost": 6000,
+            "share_numerator": 20000,
+            "rounded_charge": 10000,
+            "exact_excess_numerator": 8000,
+            "rounded_excess": 4000
+          },
+          {
+            "mask": 2,
+            "standalone_cost": 6000,
+            "share_numerator": 20000,
+            "rounded_charge": 10000,
+            "exact_excess_numerator": 8000,
+            "rounded_excess": 4000
+          }
+        ]
+      },
+      "allocation_hash": null
+    },
+    {
+      "id": "example:review-missing-price",
+      "label": "Review required",
+      "owner": "0x3c4d5e6f708192a3b4c5d6e7f8091a2b3c4d5e6f",
+      "state": "REVIEW",
+      "revision": 1,
+      "approvals": [],
+      "input": {
+        "title": "Workshop materials with an open price line",
+        "currency": "GBP",
+        "quotation": "Serving the tutor alone costs 85.00. Serving both participants together is priced at a rate that the supplier has not yet confirmed for this quarter. No other figure is available for the pair.",
+        "source_locator": "Rate card pending supplier confirmation",
+        "members": [
+          {
+            "name": "Tutor",
+            "address": "0x6f708192a3b4c5d6e7f8091a2b3c4d5e6f70819",
+            "description": "Plans the session and prepares the materials."
+          },
+          {
+            "name": "Assistant",
+            "address": "0x708192a3b4c5d6e7f8091a2b3c4d5e6f708192a",
+            "description": "Sets out the room and supports each participant."
+          }
+        ]
+      },
+      "input_hash": "fixture",
+      "accepted": {
+        "rows": [
+          {
+            "mask": 1,
+            "status": "KNOWN",
+            "cost": 8500,
+            "quote": "Serving the tutor alone costs 85.00."
+          },
+          {
+            "mask": 2,
+            "status": "UNKNOWN",
+            "cost": null,
+            "quote": ""
+          },
+          {
+            "mask": 3,
+            "status": "UNKNOWN",
+            "cost": null,
+            "quote": ""
+          }
+        ]
+      },
+      "proof": {
+        "status": "REVIEW",
+        "unresolved": [
+          2,
+          3
+        ]
+      },
+      "allocation_hash": null
+    }
+  ]
+}

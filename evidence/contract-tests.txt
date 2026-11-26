@@ -1,0 +1,27 @@
+# FairShare contract test suite
+# python3 -m unittest discover -s tests -v
+# 2026-11-26T14:05:56Z
+
+test_efficient_split_for_a_additive_table (test_contract.AllocationTests.test_efficient_split_for_a_additive_table) ... ok
+test_factorial_and_size (test_contract.AllocationTests.test_factorial_and_size) ... ok
+test_nonmonotone_table_is_blocked_before_splitting (test_contract.AllocationTests.test_nonmonotone_table_is_blocked_before_splitting) ... ok
+test_surcharge_table_is_blocked (test_contract.AllocationTests.test_surcharge_table_is_blocked) ... ok
+test_unknown_row_goes_to_review (test_contract.AllocationTests.test_unknown_row_goes_to_review) ... ok
+test_contract_inherits_the_runtime_contract_base (test_contract.ConsensusSurfaceTests.test_contract_inherits_the_runtime_contract_base) ... skipped 'the GenLayer contract runtime is not installed'
+test_write_entry_points_are_decorated (test_contract.ConsensusSurfaceTests.test_write_entry_points_are_decorated) ... skipped 'the GenLayer contract runtime is not installed'
+test_grounded_quote_is_accepted (test_contract.FindingsTests.test_grounded_quote_is_accepted) ... ok
+test_known_cost_must_be_grounded_in_the_quotation (test_contract.FindingsTests.test_known_cost_must_be_grounded_in_the_quotation) ... ok
+test_requires_every_mask (test_contract.FindingsTests.test_requires_every_mask) ... ok
+test_accepts_a_well_formed_roster (test_contract.InputValidationTests.test_accepts_a_well_formed_roster) ... ok
+test_rejects_duplicate_json_keys (test_contract.InputValidationTests.test_rejects_duplicate_json_keys) ... ok
+test_rejects_duplicate_member_names (test_contract.InputValidationTests.test_rejects_duplicate_member_names) ... ok
+test_rejects_unknown_top_level_key (test_contract.InputValidationTests.test_rejects_unknown_top_level_key) ... ok
+test_rejects_zero_address (test_contract.InputValidationTests.test_rejects_zero_address) ... ok
+test_contract_declares_the_public_surface (test_contract.PublicSurfaceTests.test_contract_declares_the_public_surface) ... ok
+test_protocol_constants (test_contract.PublicSurfaceTests.test_protocol_constants) ... ok
+test_rules_prompt_is_english_and_bounded (test_contract.PublicSurfaceTests.test_rules_prompt_is_english_and_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.001s
+
+OK (skipped=2)
